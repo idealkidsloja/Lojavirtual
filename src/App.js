@@ -1,24 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import { Routes, Route } from 'react-router-dom';
+import ProdutoForm from './pages/ProdutoForm';
+import Carrinho from './pages/Carrinho';
+import Checkout from './pages/Checkout';
+import MeusPedidos from './pages/MeusPedidos';
+import AdminPedidos from './pages/AdminPedidos';
+import PrivateRoute from './components/PrivateRoute';
+import Home from './pages/Home'; // Assuming you have a Home page to render as your main page.
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/carrinho" element={<PrivateRoute><Carrinho /></PrivateRoute>} />
+      <Route path="/checkout" element={<PrivateRoute><Checkout /></PrivateRoute>} />
+      <Route path="/admin/produtos/editar/:id" element={<PrivateRoute><ProdutoForm /></PrivateRoute>} />
+      <Route path="/meus-pedidos" element={<PrivateRoute><MeusPedidos /></PrivateRoute>} />
+      <Route path="/admin/pedidos" element={<PrivateRoute><AdminPedidos /></PrivateRoute>} />
+    </Routes>
   );
 }
 
