@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#C8A2E8"/>
+      <stop offset="0.5" stop-color="#F7C6D7"/>
+      <stop offset="1" stop-color="#CDEAF5"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="30" fill="url(#g)"/>
+  <g transform="translate(30,40)" fill="#2d2530" font-family="Quicksand, sans-serif">
+    <text x="0" y="60" font-size="28" font-weight="700">Mimos</text>
+    <text x="0" y="100" font-size="20" font-weight="600" fill="#3b2f47">&amp; Sonhos</text>
+  </g>
+</svg>
